@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">linearLayout</string>
+    <string name="inputHint1">Enter Your First Number : </string>
+    <string name="inputHint2">Enter Your Second Number</string>
+    <string name="add">addition</string>
+    <string name="sub">subtract</string>
+    <string name="output">Output</string>
+</resources>
