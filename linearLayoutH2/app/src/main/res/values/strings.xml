@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">linearLayoutH</string>
+    <string name="inputHint1">Num1:</string>
+    <string name="inputHint2">Num2:</string>
+    <string name="add">+</string>
+    <string name="sub">-</string>
+    <string name="output">ANSWER</string>
+</resources>
