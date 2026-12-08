@@ -1,4 +1,4 @@
-package com.example.linearlayoutV;
+package com.example.linearlayoutv;
 
 import android.os.Bundle;
 

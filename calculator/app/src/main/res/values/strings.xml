@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">calculator</string>
+    <string name="in1">Num 1 :</string>
+    <string name="in2">Num 2 :</string>
+    <string name="add">+</string>
+    <string name="sub">-</string>
+    <string name="mul">*</string>
+    <string name="div">/</string>
+    <string name="History">Show History</string>
+    <string name="showH">Show History</string>
+    <string name="clearH">Clear History</string>
+</resources>
